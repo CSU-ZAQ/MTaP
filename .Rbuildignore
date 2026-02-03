@@ -1,0 +1,57 @@
+# 开发文件和目录
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.Renviron
+^\.Rhistory
+^\.RData
+^\.Ruserdata$
+
+# 版本控制目录
+^\.git$
+^\.svn$
+^\.hg$
+
+# 构建相关
+^.*\.tar\.gz$
+^.*\.tgz$
+^MTaP\.Rcheck/
+^.*\.Rcheck/
+
+# 文档和测试的中间文件
+^docs/
+^vignettes/.*\.html$
+^vignettes/.*\.pdf$
+^inst/doc/
+
+# 开发工具配置
+^\.travis\.yml$
+^\.github/
+^\.gitlab-ci\.yml$
+^appveyor\.yml$
+^codecov\.yml$
+
+# 临时文件和日志
+^.*.log$
+^.*.out$
+^tmp/
+^temp/
+
+# 特定于本项目的文件
+^TODO$
+^NEWS\.md$    # 如果需要可以保留，但通常忽略
+^CHANGELOG\.md$
+^CITATION$
+^CONDUCT\.md$
+^CONTRIBUTING\.md$
+
+# 示例输出文件（用户生成）
+^example_.*\.csv$
+^example_.*\.txt$
+^test_.*\.csv$
+^test_.*\.txt$
+
+# 特定开发文件
+^dev/
+^_pkgdown\.yml$
+^_site/
+^pkgdown/

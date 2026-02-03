@@ -1,0 +1,24 @@
+Package: MTaP
+Type: Package
+Title: Multi-level Taxonomy Profiler for 16S rRNA Data Analysis
+Version: 1.0.0
+Author: Aoqi Zhang
+Maintainer: Aoqi Zhang <aoqizhangcsu@163.com>
+Description: MTaP is an R package for microbial taxonomy profiling 
+    from 16S rRNA sequencing data. It processes OTU and taxonomy tables
+    to generate multi-level species abundance profiles with comprehensive
+    reporting and visualization capabilities.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    data.table (>= 1.14.0),
+    dplyr (>= 1.0.0),
+    magrittr (>= 2.0.1),
+    rlang (>= 1.1.0)
+Suggests:
+    testthat (>= 3.0.0),
+    knitr (>= 1.40),
+    rmarkdown (>= 2.18),
+    ggplot2 (>= 3.4.0)
+RoxygenNote: 7.3.3
